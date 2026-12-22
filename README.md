@@ -4,10 +4,12 @@ BSIT student (System Development track) at **PHINMA University of Pangasinan**. 
 
 ---
 
-### 🚀 Featured Projects
-- **Verif-AI** — A collaborative scam-detection web platform designed to help elderly and non-tech-savvy users stay safe online.
-- **RegistrarConnect** — A digital document-tracking and transaction portal built for streamlining registrar requests.
-- **AWS Serverless Backend** — Cloud-native API and database architecture powered by API Gateway, Lambda, and DynamoDB.
+### 💡 Currently Exploring
+- Building practical AI tools for education and everyday problems
+- Modern web dev and smoother frontend user experiences
+- Designing cleaner APIs and more reliable backends
+- Automating deployments and cloud workflows on AWS
+- Game mechanics, level flow, and 3D world-building
 
 ---
 
